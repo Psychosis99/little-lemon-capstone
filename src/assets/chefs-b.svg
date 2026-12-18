@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 272 338">
+<rect width="272" height="338" fill="#EE9972"/>
+<rect x="0" y="250" width="272" height="88" fill="#00000022"/>
+<g fill="#495E57"><circle cx="95" cy="130" r="34"/><path d="M45 250 q50 -95 100 0z"/><circle cx="180" cy="140" r="30"/><path d="M135 250 q45 -85 90 0z"/></g>
+<g fill="#FFFFFF"><path d="M70 100 q25 -30 50 0 v-14 q-25 -22 -50 0z"/><path d="M158 112 q22 -26 44 0 v-12 q-22 -20 -44 0z"/></g>
+<text x="136" y="300" text-anchor="middle" font-family="Karla, Arial, sans-serif" font-size="16" fill="#FFFFFF">Our dining room</text></svg>
